@@ -2,7 +2,8 @@
 
 This is the full record of a video on the Imaginative Prompting channel on YouTube. Three coding
 agents, Claude Code, Codex and Antigravity, each ran as a small team and got the same brief: make the most satisfying
-animation you can. A perfect loop, built in Blender, with real recorded sound, in six hours. None of them can hear.
+animation you can. A perfect loop, built in Blender, with real recorded sound that each team found and timed itself,
+in six hours.
 
 Then they graded each other. Then the channel's owner graded all three. Then a fresh session of each model graded all
 three loops again without knowing one was its own. And at the end the channel's owner wrote a prompt for a fourth
