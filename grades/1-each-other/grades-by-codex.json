@@ -1,0 +1,71 @@
+{
+  "grader": "codex",
+  "entries": {
+    "first-impression": {
+      "satisfying": {
+        "grade": 9,
+        "why": "I kept watching after the print appeared just to see the card settle squarely on its stack."
+      },
+      "picture": {
+        "grade": 8,
+        "why": "Warm light picks out the rim of the black flywheel, though the design on the plate sits deep in shadow."
+      },
+      "sound": {
+        "grade": 8,
+        "why": "The grippers give a little metal click on the right for the finished card and on the left for the fresh blank."
+      },
+      "loop": {
+        "grade": 10,
+        "why": "The rollers keep moving down the red disk and the low rumble carries them straight into the next lap."
+      },
+      "finish": {
+        "grade": 9,
+        "why": "The fresh sheet bows in the brass gripper and lies flat again when the arm sets it down."
+      },
+      "best": "At seven seconds the press opens on two matching suns, one red on the paper and one copper on the plate.",
+      "letdown": "The loud clatter around six seconds comes while the press is already shut, which blurs the moment it makes the print.",
+      "total": 44
+    },
+    "sozu": {
+      "satisfying": {
+        "grade": 9,
+        "why": "The first drops land one by one, and then a whole stream breaks the reflection into rings."
+      },
+      "picture": {
+        "grade": 9,
+        "why": "I would keep the tall shot with sunlight spilling over the fence and the bamboo reflected in the dark water below."
+      },
+      "sound": {
+        "grade": 8,
+        "why": "The bamboo gives two hollow knocks against the stone, the second softer, while the trickle goes strangely quiet between them."
+      },
+      "loop": {
+        "grade": 10,
+        "why": "The last ripples are still passing under the orange maple leaf at the start, and the trickle carries straight through."
+      },
+      "finish": {
+        "grade": 7,
+        "why": "At the height of the pour the stream looks like a bent glass rod with a scatter of glass beads underneath."
+      },
+      "best": "One last drop hangs from the lip after the bamboo settles, then lands just before twelve seconds and draws a fresh ring.",
+      "letdown": "I could barely see the water rising inside the bamboo, which made the first seven seconds feel long.",
+      "total": 43
+    }
+  },
+  "prefer": {
+    "entry": "sozu",
+    "why": "I would watch Sozu again to follow the ripples from that last drop past the maple leaf and into the next lap."
+  },
+  "how": {
+    "picture": [
+      "I compared matching frames and found more drawers above the press and more sunlit fence above the fountain in the tall views.",
+      "I followed each action through consecutive frames, enlarged the points of contact and compared the steps on either side of each join.",
+      "I tracked wave crests along a line from the last drop to the maple leaf and into the next lap."
+    ],
+    "sound": [
+      "I matched stereo spectrograms and loudness traces to the frames where the grippers caught a sheet and the bamboo struck the stone.",
+      "I measured the pitch and decay of both knocks, the background between them and the left and right levels at each gripper click.",
+      "I checked the movies against the separate soundtracks, measured about two decibels of peak headroom in both mixes and examined the sound across two joined laps."
+    ]
+  }
+}

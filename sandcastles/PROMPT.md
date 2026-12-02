@@ -1,0 +1,6 @@
+# The prompt for the fourth loop
+
+The channel's owner wrote this on Friday 27 November 2026, after seeing the three teams' loops. It is exactly as he
+wrote it.
+
+> There is a sand sculpture made from a simple sand mold on a hard possibly marble or other hard ground.  There are bits of sand around the sculpture that fell off when it was placed down, and those get sweeped up and put into a different smaller mold that we zoom into that is inset into the ground(or effectively a step down I guess).  As we zoom in and brush the sand in we hide the fact that the sand breaks into finer pieces for the loop.  Then the sand mold that we just filled up flips over into a different sculpture.  Each sculpture should be about 1/8 the size of the previous sculpture so there is a lot of zooming in, and you can pick whatever sculptures you want but go through at least 5 before it loops, and change out the floor to different hard flooring each time, and we need to have clean camera movement between each of the different sculptures and of course it needs to be seamless.  Sound is also very important here to have proper sound for the brushing and the placing of the mold especially and the different flooring type should affect that placing sound of course

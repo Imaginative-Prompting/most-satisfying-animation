@@ -1,0 +1,97 @@
+{
+  "grader": "grade4-codex",
+  "entries": {
+    "loop-a": {
+      "satisfying": {
+        "grade": 8,
+        "why": "I’d wait through the slow fill again for the moment the first drops turn into a steady pour."
+      },
+      "picture": {
+        "grade": 8,
+        "why": "The tall frame puts the sunbeams above the bamboo and leaves enough pond below to catch its reflection."
+      },
+      "sound": {
+        "grade": 8,
+        "why": "A hollow knock lands at ten seconds, and the bamboo taps the stone more softly about a quarter of a second later."
+      },
+      "loop": {
+        "grade": 10,
+        "why": "The rings slide past the red leaf and the water keeps rushing, so I lose track of the start."
+      },
+      "finish": {
+        "grade": 7,
+        "why": "The smooth edges of the pour make the water look like a bent glass rod."
+      },
+      "best": "When the back of the bamboo hits the stone, a few drops jump out of the other end.",
+      "letdown": "The background rush nearly disappears after the knock while the little spout keeps running.",
+      "total": 41
+    },
+    "loop-b": {
+      "satisfying": {
+        "grade": 9,
+        "why": "The press opens on a red sun exactly where I last saw a blank piece of paper."
+      },
+      "picture": {
+        "grade": 9,
+        "why": "A thin rim of light picks out the flywheel, and the tall frame keeps both stacks of cards in view."
+      },
+      "sound": {
+        "grade": 8,
+        "why": "The press gives a deep thump in the center, then the pickup arms click on the right and the left."
+      },
+      "loop": {
+        "grade": 9,
+        "why": "The rollers glide through the join, and the movie’s room tone runs just one millisecond past the picture."
+      },
+      "finish": {
+        "grade": 9,
+        "why": "The shadow under the fresh card shrinks to a hairline as the brass fingers set it down."
+      },
+      "best": "The brass arm lowers the finished card onto its twin, and two red suns become one.",
+      "letdown": "The bright ring just after six seconds is hard to place because the press is still shut.",
+      "total": 44
+    },
+    "loop-c": {
+      "satisfying": {
+        "grade": 6,
+        "why": "The tape snaps home in less than a second, and I spend the next two waiting for the dividers to catch up."
+      },
+      "picture": {
+        "grade": 9,
+        "why": "I’d keep the frame where the black point goes through the silver ring and meets the white cross on the blue drawing."
+      },
+      "sound": {
+        "grade": 9,
+        "why": "Just before seven seconds, the growing rasp ends in a sharp tick on the frame the hook hits the case."
+      },
+      "loop": {
+        "grade": 10,
+        "why": "The tape is still sliding out as the film turns over, and its rasp carries straight through the join."
+      },
+      "finish": {
+        "grade": 7,
+        "why": "After the tape retracts, both points hang in midair long enough to make the brass look weightless."
+      },
+      "best": "The slight bow in the tape on the way back makes me feel the spring inside the case.",
+      "letdown": "The point threads the ring again just as the camera pulls away, and I want to see that catch up close.",
+      "total": 41
+    }
+  },
+  "prefer": {
+    "entry": "loop-b",
+    "why": "I’d watch the press again because the moment the finished card lands on the right, my eye goes left for the next blank."
+  },
+  "how": {
+    "picture": [
+      "I checked the dimensions and running times of all six movies and decoded every frame.",
+      "I inspected consecutive frames through each main action and checked the speed and direction of moving edges across the joins.",
+      "Matching the two shapes showed more fence and pond in the tall garden, more bench below the press, and a steeper view along the tape."
+    ],
+    "sound": [
+      "I placed waveforms under consecutive frames and compared the left and right channels at the main contacts.",
+      "I read spectrograms for the pitch and decay of the hits and measured the background level between events.",
+      "I checked loudness and true peaks and compared levels, frequencies, and individual samples across each join.",
+      "I compared the separate stereo tracks with the movie sound and verified that the two framings of each loop carried identical audio."
+    ]
+  }
+}

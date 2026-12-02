@@ -1,0 +1,45 @@
+{
+  "grader": "channel-owner",
+  "scale": "each part out of 10, total out of 50; a pair is a range he gave",
+  "entries": {
+    "sozu": {
+      "satisfying": 5,
+      "picture": 4,
+      "sound": 7,
+      "loop": 3,
+      "finish": [
+        2.5,
+        3
+      ],
+      "total": [
+        21.5,
+        22
+      ]
+    },
+    "drawn-to-scale": {
+      "satisfying": 2,
+      "picture": 4,
+      "sound": [
+        6,
+        6.5
+      ],
+      "loop": 3,
+      "finish": [
+        5.5,
+        6
+      ],
+      "total": [
+        20.5,
+        21.5
+      ]
+    },
+    "first-impression": {
+      "satisfying": 2,
+      "picture": 4,
+      "sound": 4,
+      "loop": 3,
+      "finish": 4,
+      "total": 17
+    }
+  }
+}

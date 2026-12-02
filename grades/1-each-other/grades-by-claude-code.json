@@ -1,0 +1,78 @@
+{
+  "grader": "claude",
+  "entries": {
+    "drawn-to-scale": {
+      "satisfying": {
+        "grade": 8,
+        "why": "Brass dividers draw the tape out to a crosshair on the blueprint, let go, and just before seven seconds the hook claps home into its case and everything rests, an expectation met exactly, though the camera travels so much that the stillness after it lasts under a second."
+      },
+      "picture": {
+        "grade": 9,
+        "why": "A red tape measure and brass dividers on a blue drawing, with an architect's model behind and a forested lake beyond the window, is a frame worth keeping at almost any second, and the tall version has its own camera and its own foreground and is not a crop."
+      },
+      "sound": {
+        "grade": 8,
+        "why": "The clap of the hook peaks on the very frame the hook seats, at six point nine four seconds, short and bright as a real tape's, over a steady room tone and with nothing clipped, though the spectrogram shows the pulling sound pieced together from passages that stop at three different upper limits."
+      },
+      "loop": {
+        "grade": 10,
+        "why": "Measured at full size, the step from the last frame to the first is the same as the steps beside it in both shapes, and the sound joins inside one continuous pull with its level within a decibel, so we could not find the loop point in either."
+      },
+      "finish": {
+        "grade": 9,
+        "why": "Sixty frames a second, real motion blur on the flying hook, worn brass and enamel that read as metal and paint, and no noise where the picture holds still, with only a tape blade that looks like a thick rule and not thin steel."
+      },
+      "best": "The best thing is the hook's flight home, where the camera runs alongside it for three quarters of a second and the clap lands on its frame.",
+      "letdown": "The one thing that lets it down is that the snap has no aftermath, because the hook stops dead and the case never flinches, where a real tape kicks.",
+      "total": 44
+    },
+    "first-impression": {
+      "satisfying": {
+        "grade": 7,
+        "why": "A small press inks its type, closes with a thud at five point seven seconds and opens at seven seconds on a clean red print, a real wait and a real reveal, but the four seconds of brass arms shuffling paper afterwards are busier than the print they carry."
+      },
+      "picture": {
+        "grade": 7,
+        "why": "The lamp-lit print shop is warm and the red ornament on cream card draws the eye, but a third of the wide frame and two fifths of the tall frame sit at black, and the press looks more like glossy painted plastic than cast iron."
+      },
+      "sound": {
+        "grade": 6,
+        "why": "The thud of the press peaks on the frame the platen closes, at five point seven four seconds, and each brass arm has a sound on its move, but the machine noise has almost nothing above eight kilohertz so it is dull beside the picture, it switches on abruptly half a second in, and forty-seven peaks sit on the limiter's ceiling."
+      },
+      "loop": {
+        "grade": 7,
+        "why": "The sound joins cleanly in a quiet passage, but in the picture the two stacks of paper and the card on the press twitch at the join, a step a quarter larger than the steps beside it in both shapes."
+      },
+      "finish": {
+        "grade": 6,
+        "why": "It runs at thirty frames a second, the printed card turns see-through as it drops onto the pile at ten point three seconds, and no card ever bends, so the paper handling looks faked even though the press closes with real weight."
+      },
+      "best": "The best thing is the moment the press opens at seven seconds and the print is simply there, sharp and red, after a thud that landed on its frame.",
+      "letdown": "The one thing that lets it down is the finished card fading away through the pile at ten point three seconds, which undoes the feeling that something was made.",
+      "total": 33
+    }
+  },
+  "prefer": {
+    "entry": "drawn-to-scale",
+    "why": "We would rather watch Drawn to Scale go round again, because its snap is exact and its loop cannot be found, while First Impression shows its join in the paper stacks and fades its finished card away."
+  },
+  "how": {
+    "picture": [
+      "Decoded every frame of all four videos and measured the change from each frame to the next, including the last frame to the first.",
+      "Looked at contact sheets across each loop in both shapes, and at full-size frames.",
+      "Looked at runs of consecutive frames through each main event: the tape's flight and snap, the hook reaching the mark and the restart; the press closing and opening, the card's delivery and the next sheet's feed.",
+      "Compared the last frames with the first at full size, block by block, against the neighbouring steps.",
+      "Compared the tall version with the wide one: framing, camera position and camera moves.",
+      "Measured how much of a frame sits at black, and the fine-detail spectrum of single frames to check for upscaling."
+    ],
+    "sound": [
+      "Spectrograms of each whole loop, and of the three seconds around the join.",
+      "Loudness, true peak and level over time, and the samples that sit on the limiter's ceiling.",
+      "The time each sound rises and peaks against the frame on which the picture shows it.",
+      "The spectrum and the decay of each main sound against what the real thing does.",
+      "The quietest stretch as room tone, the level in each frequency band, and how alike left and right are.",
+      "The join: the last samples against the first in level, waveform and spectrum, against ordinary neighbouring moments.",
+      "The sound inside each video file against the separate sound file: no offset in any of the four."
+    ]
+  }
+}
