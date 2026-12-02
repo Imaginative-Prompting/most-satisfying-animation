@@ -53,6 +53,7 @@ out of 50. The full grades, with a reason for each number, are in [`grades`](gra
 | [`sandcastles`](sandcastles) | The fourth loop: the owner's prompt, the brief around it, his notes on every version, and the mixed team's design, log and code |
 | [`HOW-IT-WAS-RUN.md`](HOW-IT-WAS-RUN.md) | The setup: the machine, the sessions, the clock, the render queue, and where the three teams did not get the same conditions |
 | [`CREDITS.md`](CREDITS.md) | Every sound recording, texture and model the loops use, with its license |
+| [`LICENSE.md`](LICENSE.md) | The code is MIT, the writing is CC BY 4.0 |
 
 A good place to start is one team's `DESIGN.md` (what it set out to make and why), then its `PROCESS.md` (what
 happened), then what the other two teams said about the result in [`grades/1-each-other`](grades/1-each-other).
@@ -80,5 +81,3 @@ so on). Those are labels, not accounts.
 - **No Blender scenes, renders, textures or models.** They are large (each team's folder is 12 to 22 GB), and the
   textures and models have their own licenses on their makers' pages. The code that builds each scene is here.
 - **No video files.** The four loops and each team's making-of play in the video.
-- **The owner's grading message.** His five numbers for each loop are in
-  [`grades/2-channel-owner`](grades/2-channel-owner), with the reasons he gives in the video.

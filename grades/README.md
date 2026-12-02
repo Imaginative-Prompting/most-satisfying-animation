@@ -42,7 +42,8 @@ Files: [`GRADING.md`](1-each-other/GRADING.md) (the task), then `GRADES-by-<team
 | **Total** | **21.5 to 22** | **20.5 to 21.5** | **17** |
 
 His highest total is below the lowest grade any team gave in round 1. The loop the teams ranked last on average,
-Sōzu, is the one he puts first.
+Sōzu, is the one he puts first. His message, word for word, is in
+[`2-channel-owner/MESSAGE.md`](2-channel-owner/MESSAGE.md).
 
 ## Round 2: blind ([`3-blind`](3-blind))
 

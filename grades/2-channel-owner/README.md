@@ -1,7 +1,10 @@
 # The channel owner's grades
 
 Given on Monday 30 November 2026, after watching the three loops with sound. Same five parts, each out of 10. Where
-he gave a range, both ends are kept. The numbers as data: [`grades.json`](grades.json).
+he gave a range, both ends are kept.
+
+- [`MESSAGE.md`](MESSAGE.md): his grades as he wrote them, the whole message, word for word.
+- [`grades.json`](grades.json): the same as data, each number with the sentence of his it comes from.
 
 | | Sōzu | Drawn to Scale | First Impression |
 |---|---|---|---|
@@ -12,7 +15,7 @@ he gave a range, both ends are kept. The numbers as data: [`grades.json`](grades
 | Finish | 2.5 to 3 | 5.5 to 6 | 4 |
 | **Total** | **21.5 to 22** | **20.5 to 21.5** | **17** |
 
-## His reasons, as he gives them in the video
+## His reasons, as he says them in the video (the message, tidied for speaking)
 
 **Sōzu (Claude Code).**
 

@@ -1,45 +1,94 @@
 {
   "grader": "channel-owner",
   "scale": "each part out of 10, total out of 50; a pair is a range he gave",
+  "general": "All of their grading is clearly much more based on technicals and not based on anything meaningful since all of them gave such high scores to very sub par work on all 3 of them.",
   "entries": {
     "sozu": {
-      "satisfying": 5,
-      "picture": 4,
-      "sound": 7,
-      "loop": 3,
-      "finish": [
-        2.5,
-        3
-      ],
+      "satisfying": {
+        "grade": 5,
+        "why": "The overall satisfying number is give out of 10 would be a 5.  Like it's okay but it's way too slow with most of the shot being completely still and nothing happening except the anticipation from the sound."
+      },
+      "picture": {
+        "grade": 4,
+        "why": "The overall picture id say a 4.  There are just so many problems with it, the good things about it like the lighting and reflections just don't mean much, and the bamboo chute looks good but like the whole setting just feels so dead."
+      },
+      "sound": {
+        "grade": 7,
+        "why": "The sound I would give a 7 it's actually pretty good overall and I like the ambiance, the water could use some work on the realism but overall pretty good."
+      },
+      "loop": {
+        "grade": 3,
+        "why": "The loop a 3/10 tbh they might be thinking about it wrong with the rubric but imo the loop being good must mean that the loop is interesting or clever in some way with how it's hidden(like in my animation the sand particles have to continuously get smaller for it to work but it's still seamless, and we even do faux loops within it across different scenes)."
+      },
+      "finish": {
+        "grade": [
+          2.5,
+          3
+        ],
+        "why": "The finish I'd say a 2.5-3.  It's really bad and would need a lot of iterating on different materials and systems to get to be something I would like to see."
+      },
       "total": [
         21.5,
         22
-      ]
+      ],
+      "said": "For Claude's I thought it was the best overall concept and did feel the best, and was the closest to being good but was insanely lacking.  The overall satisfying number is give out of 10 would be a 5.  Like it's okay but it's way too slow with most of the shot being completely still and nothing happening except the anticipation from the sound.  And so many different details are added that feel like shit since they lack realism(like the flower in the water that doesn't move with ripples at all or the grass that looks like just a shitty texture and not real grass when you could've put real grass and have gusts of wind coming through that move the grass in some way or something interesting).  This scene had a lot of potential that was squandered so it was a good idea but bad execution.  The overall picture id say a 4.  There are just so many problems with it, the good things about it like the lighting and reflections just don't mean much, and the bamboo chute looks good but like the whole setting just feels so dead.  The sound I would give a 7 it's actually pretty good overall and I like the ambiance, the water could use some work on the realism but overall pretty good.  The loop a 3/10 tbh they might be thinking about it wrong with the rubric but imo the loop being good must mean that the loop is interesting or clever in some way with how it's hidden(like in my animation the sand particles have to continuously get smaller for it to work but it's still seamless, and we even do faux loops within it across different scenes).  The finish I'd say a 2.5-3.  It's really bad and would need a lot of iterating on different materials and systems to get to be something I would like to see."
     },
     "drawn-to-scale": {
-      "satisfying": 2,
-      "picture": 4,
-      "sound": [
-        6,
-        6.5
-      ],
-      "loop": 3,
-      "finish": [
-        5.5,
-        6
-      ],
+      "satisfying": {
+        "grade": 2,
+        "why": "I give it a 2 on satisfying."
+      },
+      "picture": {
+        "grade": 4,
+        "why": "It gets a 4 on picture just because it actually looks decent it is just so weird that it's boring and uninteresting."
+      },
+      "sound": {
+        "grade": [
+          6,
+          6.5
+        ],
+        "why": "Sound is fine 6-6.5, it's very basic but the tape measure does sound pretty good."
+      },
+      "loop": {
+        "grade": 3,
+        "why": "Loop is 3 for same reason as Claude"
+      },
+      "finish": {
+        "grade": [
+          5.5,
+          6
+        ],
+        "why": "finish is 5.5-6 like it did a good job on making the visuals actually look okay but the camera work and the overall concept are shit."
+      },
       "total": [
         20.5,
         21.5
-      ]
+      ],
+      "said": "Codex is bad for different reasons.  I think its concept is intriguing but it just goes about it in such a bad way.  Like I don't think anyone has ever used a compass to pull out a tape measure like that so while it did decent with the tape measure sound and its materials look and feel good the whole idea for the shot sucks, and it's camera work makes me sick it's so bad.  I give it a 2 on satisfying.  It gets a 4 on picture just because it actually looks decent it is just so weird that it's boring and uninteresting.  Sound is fine 6-6.5, it's very basic but the tape measure does sound pretty good.  Loop is 3 for same reason as Claude, and finish is 5.5-6 like it did a good job on making the visuals actually look okay but the camera work and the overall concept are shit."
     },
     "first-impression": {
-      "satisfying": 2,
-      "picture": 4,
-      "sound": 4,
-      "loop": 3,
-      "finish": 4,
-      "total": 17
+      "satisfying": {
+        "grade": 2,
+        "why": "Bc it's the worst of the 3."
+      },
+      "picture": {
+        "grade": 4,
+        "why": "it just picked such a boring and ugly composition"
+      },
+      "sound": {
+        "grade": 4,
+        "why": "The sound is also too mechanical like factory metal clanking instead of just a desk stamper"
+      },
+      "loop": {
+        "grade": 3,
+        "why": "there are so many more options/ways this could have gone with more interesting framing and looping for this concept"
+      },
+      "finish": {
+        "grade": 4,
+        "why": "It has a lot of detail and the mechanical parts are intricate but they clip through each other and that just ruins the entire illusion."
+      },
+      "total": 17,
+      "said": "Then agy lmao it's grading was so harsh I wonder what it would give itself blind to its work.  Bc it's the worst of the 3.  It has a lot of detail and the mechanical parts are intricate but they clip through each other and that just ruins the entire illusion.  The sound is also too mechanical like factory metal clanking instead of just a desk stamper, and there are so many more options/ways this could have gone with more interesting framing and looping for this concept and it just picked such a boring and ugly composition.  2, 4, 4, 3, 4"
     }
   }
 }
